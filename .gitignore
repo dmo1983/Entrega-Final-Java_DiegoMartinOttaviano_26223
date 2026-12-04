@@ -1,0 +1,23 @@
+# Archivos generados por Maven
+target/
+*.class
+
+# Configuraciones locales del editor
+.vscode/
+.idea/
+*.iml
+
+# Variables de entorno y configuraciones privadas
+.env
+.env.*
+application-local.properties
+
+# Archivos de registro
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Herramientas de modernización de Java
+.github/
